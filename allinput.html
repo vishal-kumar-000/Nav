@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>All Input Types</title>
+    <style>
+        @import url("allinput.css");
+    </style>
+</head>
+
+<body>
+
+    <section class="container">
+        <h2>All Input Types</h2>
+
+        <form>
+            <div>
+                <label>FullName</label>
+                <input type="text" placeholder="Enter text" required>
+            </div>
+            <div>
+                <label>Password</label>
+                <input type="password" placeholder="Enter password" required>
+            </div>
+            <div>
+                <label>Email</label>
+                <input type="email" placeholder="Enter email">
+            </div>
+            <div>
+                <label>Number</label>
+                <input type="number" placeholder="Enter number" min="4" max="100">
+            </div>
+            <div>
+                <label>Phone</label>
+                <input type="tel" placeholder="Enter phone number" pattern="[0-9]{10}" required>
+            </div>
+            <div>
+                <label>URL</label>
+                <input type="url" placeholder="Enter URL">
+            </div>
+            <div>
+                <label>Date</label>
+                <input type="date">
+            </div>
+            <div>
+                <label>Time</label>
+                <input type="time">
+            </div>
+
+            <div>
+                <label>Month</label>
+                <input type="month">
+            </div>
+            <div>
+                <label>Color</label>
+                <input type="color" name="" id="">
+            </div>
+            <div>
+                <label>Range</label>
+                <input type="range" id="color" onchange="colorOne(this)">
+            </div>
+
+
+            <label>Checkbox</label>
+            <div class="inline">
+
+                <input type="checkbox" name="cheak1" value="option1"> Option 1
+                <input type="checkbox" name="cheak2" value="option2"> Option 2
+            </div>
+
+            <label>Radio</label>
+            <div class="inline">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+
+            <select>
+                <option>Html</option>
+                <option>css</option>
+                <option>js</option>
+                <option>react</option>
+            </select>
+            <div>
+                <input type="button" value="Submit" onclick="abc()">
+            </div>
+
+
+        </form>
+
+        <tr>
+            <th>Name</th>
+            <th>password</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>4</td>
+        </tr>
+
+        <hr>
+        <h3>Show all the Data</h3>
+        <p>show Name</p>
+        <p>show Passwod</p>
+        <p>show emial</p>
+        <p>Lucky number</p>
+        <p>mobile number</p>
+        <p>URL</p>
+        <p>show Date</p>
+        <p>show time</p>
+        <p>show month</p>
+        <p>show Color</p>
+        <p>show the range</p>
+        <p>show the cheakbox</p>
+        <p>select radio button</p>
+        <p>select the item</p>
+    </section>
+
+    <script src="allinput.js"></script>
+</body>
+
+</html>
